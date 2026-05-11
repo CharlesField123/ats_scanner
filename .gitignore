@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment variables
+.env
+server/.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
+
+# Temp files
+*.tmp
+*.temp
+
+# Optimized resumes
+server/optimized_resumes/
+optimized_resumes/
+*_optimized*.docx
+*_optimized*.pdf
+
+# Resume files (user-specific, should not be committed)
+server/resume.docx
+server/resume.txt
+server/*.docx
+server/resume_*.docx

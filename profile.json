@@ -1,0 +1,36 @@
+{
+  "first_name": "Your",
+  "last_name": "Name",
+  "full_name": "Your Name",
+  "email": "your.email@example.com",
+  "phone": "555-555-5555",
+  "address": {
+    "street": "123 Main St",
+    "city": "Your City",
+    "state": "Your State",
+    "zip": "00000",
+    "country": "United States"
+  },
+  "linkedin": "https://www.linkedin.com/in/your-profile",
+  "github": "https://github.com/your-username",
+  "portfolio": "",
+  "university": "New Jersey Institute of Technology",
+  "degree": "Bachelor of Science in Information Technology",
+  "graduation_year": "2027",
+  "gpa": "X.X",
+  "work_authorization": "US Citizen",
+  "requires_sponsorship": false,
+  "disability_status": false,
+  "veteran_status": false,
+  "gender": "Decline to answer",
+  "ethnicity": "Decline to answer",
+  "skills": [
+    "Python",
+    "JavaScript",
+    "React",
+    "TypeScript",
+    "Java",
+    "Spring Boot"
+  ],
+  "cover_letter_intro": "I am a passionate Information Technology student with hands-on experience in AI, full-stack web development, and modern software frameworks."
+}
